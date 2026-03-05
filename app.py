@@ -17,8 +17,8 @@ import streamlit as st
 # =========================
 # Konfigurasi & Konstanta
 # =========================
-APP_TITLE = "Kamus Halal Farmasi"
-APP_SUBTITLE = "Solusi Pencarian Status Kehalalan Bahan Baku Farmasi"
+APP_TITLE = "SANG HALAL - Kamus Halal"
+APP_SUBTITLE = "Solusi Pencarian Status Kehalalan Bahan Baku Produk"
 DATA_FILE_DEFAULT = "data_halal.json"
 
 STATUS_OPTIONS = ["Halal", "Syubhat", "Haram"]
@@ -421,8 +421,9 @@ def main() -> None:
         render_tab_tentang()
 
     st.divider()
-    st.caption("© Kamus Halal Farmasi — Prototype Streamlit (CPNS Aktualisasi)")
+    st.caption("© Kamus Halal Farmasi — Mochamad Fajar Deliaz - Angkatan IV Kelompok III (Proyek Aktualisasi)")
 
 
 if __name__ == "__main__":
+
     main()
