@@ -134,4 +134,13 @@
     "Substitusi_Halal": "Jika ada isu pada eksipien tertentu, gunakan produk insulin rekombinan dengan eksipien bersertifikat halal atau formulasi alternatif sesuai persetujuan regulatori dan klinis.",
     "Referensi": "Pedoman Halal BPJPH untuk produk bioteknologi/fermentasi; ketentuan bahan penolong proses."
   }
+{
+    "Nama_Bahan": "testing",
+    "Kategori": "Bahan Aktif (Bioteknologi)",
+    "E_Number": "",
+    "Status": "Halal",
+    "Titik_Kritis": "test test test",
+    "Substitusi_Halal": "testtttt",
+    "Referensi": "okey."
+  }
 ]
